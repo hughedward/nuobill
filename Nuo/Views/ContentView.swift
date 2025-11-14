@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct ContentView: View {
-    @State private var showWelcomeScreen = true
+    @AppStorage("showWelcomeScreen") private var showWelcomeScreen = true
 
     var body: some View {
         if showWelcomeScreen {
